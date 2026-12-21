@@ -23,7 +23,7 @@ get_header();
 						<span class="site-about-kicker">About SITE</span>
 						<h2>Transforming Lives Since 1996</h2>
 						<p class="site-about-lead">
-							SITE Enterprise Promotion (SITE) is a Kenyan not-for-profit development organization, established in 1996, whose goal is the promotion of employment opportunities and economic growth among communities.
+							SITE Enterprise Promotion (SITE) is a Kenyan not-for-profit development organization, established in 1996, whose goal is the promotion of inclusive enterprises and creating employment opportunities for sustainable livelyhoods 
 						</p>
 
 						<div class="site-about-values">
@@ -38,7 +38,7 @@ get_header();
 								<span class="site-about-value-icon"><i class="fa fa-bullseye"></i></span>
 								<div>
 									<h3>Mission</h3>
-									<p>Our mission is to reduce poverty by working with communities to address their needs through sustainable livelihood projects. We empower enterprising individuals to enhance productivity, foster competitive markets, and sustainable businesses that generate income and job opportunities.</p>
+									<p>Our mission is to reduce poverty by working with communities to address their needs through sustainable livelihoods projects. We empower enterprising individuals to enhance productivity, foster competitive markets, and sustainable businesses that generate incomes and job opportunities.</p>
 								</div>
 							</div>
 						</div>
